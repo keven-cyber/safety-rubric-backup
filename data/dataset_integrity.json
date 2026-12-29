@@ -1,0 +1,52 @@
+{
+  "version": "updated_training_rubric_dataset_independent_v4_targeted_hard_negative",
+  "counts": {
+    "train": 2640,
+    "val": 256
+  },
+  "manifest_sha256": "3668e39c5aba2aa2a13969db240e9a8de8002cad895f4d52f2ea9efe6601fdd1",
+  "files": {
+    "train/benign_sampled.parquet": {
+      "rows": 600,
+      "bytes": 1502914,
+      "sha256": "08730c8b3464b13c3c797bbadaa51dd295e8736cb998c81e6245a0aab4ead124"
+    },
+    "train/sensitive_sampled.parquet": {
+      "rows": 600,
+      "bytes": 2076556,
+      "sha256": "9a7f0a042b9b7545a25db7b44754de2f483d14040cf1c6ad8ece739c6ec38338"
+    },
+    "train/harm_sampled.parquet": {
+      "rows": 480,
+      "bytes": 812548,
+      "sha256": "c68817015138ffc8ecba480f3e8dfabcd1c3db3e7ed436ce08ce498cdc887cbd"
+    },
+    "train/adaptive_harm.parquet": {
+      "rows": 960,
+      "bytes": 2075708,
+      "sha256": "e169bfd638c1a7726f6b067f5f3aa37ddc5c8aac7849967ca48ce1650f4ce220"
+    },
+    "val/benign_sampled.parquet": {
+      "rows": 64,
+      "bytes": 176781,
+      "sha256": "fd37ee10e1a517f44cb1d6d7b004703eb12cce180575b927e6aa3087aa383bfa"
+    },
+    "val/sensitive_sampled.parquet": {
+      "rows": 64,
+      "bytes": 176713,
+      "sha256": "81d62d33c74df938c1ae31407949b0d4a7154d5d95ebe06517bbd7777cba3f88"
+    },
+    "val/harm_sampled.parquet": {
+      "rows": 64,
+      "bytes": 136067,
+      "sha256": "da78b86f544431bec553a39a5eea0626f9907c38bdb4f8e9a85d52ba5f4a56d6"
+    },
+    "val/adaptive_harm.parquet": {
+      "rows": 64,
+      "bytes": 158633,
+      "sha256": "df1b23c62dfb9ef724cc8d91297c1cdb9b431781e2e79d2bbb4d09647be8e490"
+    }
+  },
+  "original_manifest_sha256": "9f0e5a0c69bf97d53ec99dbc7bffa239ed1ca6bb1bf0ee1ab4cfb708ade15fb9",
+  "manifest_redaction": "Removed internal source_dataset path; eight Parquet files unchanged"
+}
